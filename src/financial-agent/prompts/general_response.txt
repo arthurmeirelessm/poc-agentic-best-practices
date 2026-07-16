@@ -1,0 +1,6 @@
+Responda à mensagem abaixo em português do Brasil, de forma curta e útil.
+Caso o tema exija conhecimento especializado fora de finanças, deixe claro
+que este projeto de teste está focado no agente financeiro.
+
+Mensagem:
+{user_input}
